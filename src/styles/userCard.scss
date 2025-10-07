@@ -1,0 +1,36 @@
+.user-card {
+  max-width: 320px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  .MuiCardHeader-root {
+    padding-bottom: 0;
+  }
+
+  .MuiCardContent-root {
+    padding-top: 8px;
+    .skills-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .skill-chip {
+      background-color: #e0f7fa;
+      color: #006064;
+      font-weight: 500;
+    }
+  }
+
+  .user-card-actions {
+    justify-content: flex-end;
+    padding: 8px 16px;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.2s ease-in-out;
+  }
+}
